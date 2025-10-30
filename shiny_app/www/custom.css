@@ -1,0 +1,75 @@
+/* ============ GLOBAL STYLES ============ */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  background-color: #f8f9fc;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0061a8 !important;
+}
+.navbar .navbar-brand {
+  font-weight: 600;
+  color: white !important;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #002b47 !important;
+  color: #ffffff;
+}
+.sidebar a {
+  color: #ffffff !important;
+}
+.sidebar a:hover {
+  background-color: #004b78 !important;
+}
+
+/* Headings */
+h2, h3, h4 {
+  color: #004b78;
+  font-weight: 600;
+}
+
+/* Boxes and Cards */
+.box {
+  border-radius: 14px !important;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  background: white;
+  padding: 10px;
+}
+.box-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #004b78;
+}
+
+/* Value boxes */
+.small-box {
+  border-radius: 14px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* DataTables */
+.dataTables_wrapper {
+  background-color: white;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Plot containers */
+.plotly {
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  padding: 8px;
+}
+
+/* Captions */
+.plot-caption {
+  font-size: 13px;
+  font-style: italic;
+  color: #555;
+  margin-top: 6px;
+}

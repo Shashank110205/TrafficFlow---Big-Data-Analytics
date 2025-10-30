@@ -1,0 +1,139 @@
+"","Var1","Var2","Freq"
+"1",""," state_name","Length:3000       "
+"2",""," state_name","Class :character  "
+"3",""," state_name","Mode  :character  "
+"4",""," state_name",NA
+"5",""," state_name",NA
+"6",""," state_name",NA
+"7",""," city_name","Length:3000       "
+"8",""," city_name","Class :character  "
+"9",""," city_name","Mode  :character  "
+"10",""," city_name",NA
+"11",""," city_name",NA
+"12",""," city_name",NA
+"13","","     year","Min.   :2018  "
+"14","","     year","1st Qu.:2019  "
+"15","","     year","Median :2021  "
+"16","","     year","Mean   :2021  "
+"17","","     year","3rd Qu.:2022  "
+"18","","     year","Max.   :2023  "
+"19","","   month","Length:3000       "
+"20","","   month","Class :character  "
+"21","","   month","Mode  :character  "
+"22","","   month",NA
+"23","","   month",NA
+"24","","   month",NA
+"25","","day_of_week","Length:3000       "
+"26","","day_of_week","Class :character  "
+"27","","day_of_week","Mode  :character  "
+"28","","day_of_week",NA
+"29","","day_of_week",NA
+"30","","day_of_week",NA
+"31","","time_of_day","Length:3000       "
+"32","","time_of_day","Class :character  "
+"33","","time_of_day","Mode  :character  "
+"34","","time_of_day",NA
+"35","","time_of_day",NA
+"36","","time_of_day",NA
+"37","","accident_severity","Length:3000       "
+"38","","accident_severity","Class :character  "
+"39","","accident_severity","Mode  :character  "
+"40","","accident_severity",NA
+"41","","accident_severity",NA
+"42","","accident_severity",NA
+"43","","number_of_vehicles_involved","Min.   :1.000  "
+"44","","number_of_vehicles_involved","1st Qu.:2.000  "
+"45","","number_of_vehicles_involved","Median :3.000  "
+"46","","number_of_vehicles_involved","Mean   :2.996  "
+"47","","number_of_vehicles_involved","3rd Qu.:4.000  "
+"48","","number_of_vehicles_involved","Max.   :5.000  "
+"49","","vehicle_type_involved","Length:3000       "
+"50","","vehicle_type_involved","Class :character  "
+"51","","vehicle_type_involved","Mode  :character  "
+"52","","vehicle_type_involved",NA
+"53","","vehicle_type_involved",NA
+"54","","vehicle_type_involved",NA
+"55","","number_of_casualties","Min.   : 0.000  "
+"56","","number_of_casualties","1st Qu.: 2.000  "
+"57","","number_of_casualties","Median : 5.000  "
+"58","","number_of_casualties","Mean   : 5.066  "
+"59","","number_of_casualties","3rd Qu.: 8.000  "
+"60","","number_of_casualties","Max.   :10.000  "
+"61","","number_of_fatalities","Min.   :0.000  "
+"62","","number_of_fatalities","1st Qu.:1.000  "
+"63","","number_of_fatalities","Median :2.000  "
+"64","","number_of_fatalities","Mean   :2.455  "
+"65","","number_of_fatalities","3rd Qu.:4.000  "
+"66","","number_of_fatalities","Max.   :5.000  "
+"67","","weather_conditions","Length:3000       "
+"68","","weather_conditions","Class :character  "
+"69","","weather_conditions","Mode  :character  "
+"70","","weather_conditions",NA
+"71","","weather_conditions",NA
+"72","","weather_conditions",NA
+"73",""," road_type","Length:3000       "
+"74",""," road_type","Class :character  "
+"75",""," road_type","Mode  :character  "
+"76",""," road_type",NA
+"77",""," road_type",NA
+"78",""," road_type",NA
+"79","","road_condition","Length:3000       "
+"80","","road_condition","Class :character  "
+"81","","road_condition","Mode  :character  "
+"82","","road_condition",NA
+"83","","road_condition",NA
+"84","","road_condition",NA
+"85","","lighting_conditions","Length:3000       "
+"86","","lighting_conditions","Class :character  "
+"87","","lighting_conditions","Mode  :character  "
+"88","","lighting_conditions",NA
+"89","","lighting_conditions",NA
+"90","","lighting_conditions",NA
+"91","","traffic_control_presence","Length:3000       "
+"92","","traffic_control_presence","Class :character  "
+"93","","traffic_control_presence","Mode  :character  "
+"94","","traffic_control_presence",NA
+"95","","traffic_control_presence",NA
+"96","","traffic_control_presence",NA
+"97","","speed_limit__km_h_","Min.   : 30.00  "
+"98","","speed_limit__km_h_","1st Qu.: 51.00  "
+"99","","speed_limit__km_h_","Median : 75.00  "
+"100","","speed_limit__km_h_","Mean   : 74.94  "
+"101","","speed_limit__km_h_","3rd Qu.: 99.00  "
+"102","","speed_limit__km_h_","Max.   :120.00  "
+"103","","  driver_age","Min.   :18.00  "
+"104","","  driver_age","1st Qu.:31.00  "
+"105","","  driver_age","Median :45.00  "
+"106","","  driver_age","Mean   :44.18  "
+"107","","  driver_age","3rd Qu.:57.00  "
+"108","","  driver_age","Max.   :70.00  "
+"109","","driver_gender","Length:3000       "
+"110","","driver_gender","Class :character  "
+"111","","driver_gender","Mode  :character  "
+"112","","driver_gender",NA
+"113","","driver_gender",NA
+"114","","driver_gender",NA
+"115","","driver_license_status","Length:3000       "
+"116","","driver_license_status","Class :character  "
+"117","","driver_license_status","Mode  :character  "
+"118","","driver_license_status",NA
+"119","","driver_license_status",NA
+"120","","driver_license_status",NA
+"121","","alcohol_involvement","Length:3000       "
+"122","","alcohol_involvement","Class :character  "
+"123","","alcohol_involvement","Mode  :character  "
+"124","","alcohol_involvement",NA
+"125","","alcohol_involvement",NA
+"126","","alcohol_involvement",NA
+"127","","accident_location_details","Length:3000       "
+"128","","accident_location_details","Class :character  "
+"129","","accident_location_details","Mode  :character  "
+"130","","accident_location_details",NA
+"131","","accident_location_details",NA
+"132","","accident_location_details",NA
+"133","","    date","Length:3000       "
+"134","","    date","Class :character  "
+"135","","    date","Mode  :character  "
+"136","","    date",NA
+"137","","    date",NA
+"138","","    date",NA

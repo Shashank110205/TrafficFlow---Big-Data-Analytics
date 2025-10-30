@@ -1,0 +1,10 @@
+Prediction,Reference,N
+Fatal,Fatal,193
+Minor,Fatal,0
+Serious,Fatal,0
+Fatal,Minor,0
+Minor,Minor,202
+Serious,Minor,0
+Fatal,Serious,0
+Minor,Serious,0
+Serious,Serious,205
